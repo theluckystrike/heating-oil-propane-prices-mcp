@@ -1,0 +1,55 @@
+{
+  "name": "heating-oil-propane-prices-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for residential heating oil and propane prices: this week's EIA average price per gallon for the US and each surveyed state, weekly changes, a year ago, history and heating cost math, read live from eia.gov.",
+  "type": "module",
+  "license": "MIT",
+  "author": "theluckystrike",
+  "mcpName": "io.github.theluckystrike/heating-oil-propane-prices-mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/theluckystrike/heating-oil-propane-prices-mcp"
+  },
+  "homepage": "https://www.mcpstamp.com/servers/",
+  "bin": {
+    "heating-oil-propane-prices-mcp": "dist/stdio.js"
+  },
+  "main": "dist/stdio.js",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test",
+    "start": "node dist/stdio.js",
+    "deploy": "npx wrangler@4 deploy"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.20.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "claude",
+    "heating-oil",
+    "heating-oil-prices",
+    "propane",
+    "propane-prices",
+    "eia",
+    "home-heating",
+    "energy-prices",
+    "winter-heating",
+    "fuel-prices"
+  ]
+}

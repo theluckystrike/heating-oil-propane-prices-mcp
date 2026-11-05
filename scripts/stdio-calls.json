@@ -1,0 +1,6 @@
+[
+  ["get_heating_oil_propane_prices", {}],
+  ["get_heating_oil_propane_prices", { "state": "Maine" }],
+  ["get_heating_fuel_price_history", { "fuel": "propane", "state": "MN" }],
+  ["estimate_heating_fuel_cost", { "fuel": "heating_oil", "gallons": 200, "state": "CT" }]
+]
